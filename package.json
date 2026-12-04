@@ -1,0 +1,15 @@
+{
+  "name": "ip-worker",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CF 优选 IP 查询 Worker（页面版 v4.0）",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
