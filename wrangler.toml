@@ -1,0 +1,22 @@
+name = "cf-ip"
+main = "src/index.js"
+compatibility_date = "2026-12-04"
+workers_dev = true
+
+# 路由必须写 /* 通配，否则带 ?json=1 / ?raw=1 的请求不会被 Worker 接管
+[[routes]]
+pattern = "ip.0618.us.ci/*"
+zone_name = "0618.us.ci"
+
+# 与原项目保持一致的日志/可观测性设置，可删
+[observability]
+enabled = true
+
+[observability.logs]
+enabled = true
+head_sampling_rate = 1
+invocation_logs = true
+persist = true
+
+[observability.traces]
+enabled = false
